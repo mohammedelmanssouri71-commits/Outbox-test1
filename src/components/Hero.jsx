@@ -39,7 +39,7 @@ export default function Hero(){
                     ))}
                 </div>
             </div>
-            <img src={heroImage} alt="Hero Image" className="hero-image" fetchpriority="high" decoding="async" />
+            <img src={heroImage} alt="Hero" className="hero-image" fetchpriority="high" decoding="async" />
         </div>
     )
 }

@@ -1,11 +1,8 @@
 import Hero from "../components/Hero";
-import Navbar from "../components/Navbar";
 import Stats from "../components/Stats";
 import Services from "./Services";
 import aboutImg from "../assets/about.jpg";
 import Level from "../components/Level";
-
-import { Square } from "lucide-react";
 import tennisCourt from "../assets/tennis-court.png";
 
 
